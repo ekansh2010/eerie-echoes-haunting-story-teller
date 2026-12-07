@@ -81,7 +81,7 @@ cp .env.example .env     # add your MongoDB connection string
 npm run dev              # website on :3000, server on :5000
 ```
 
-Open **http://localhost:3000**. Demo login: `nightcrawler@void.com` / `darkness123`
+Demo login: `nightcrawler@void.com` / `darkness123`
 
 Want AI covers locally? Add `ANTHROPIC_API_KEY` to `.env`. Without it, covers are still painted, from the story's title and opening lines.
 
