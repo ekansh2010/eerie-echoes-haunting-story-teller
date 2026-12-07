@@ -48,7 +48,7 @@ The standout feature is **AI cover art**. When a writer posts a story without a 
 ```mermaid
 flowchart LR
     A[✍️ Writer posts a story] --> B[💾 Story saved instantly]
-    B --> C[🧠 Claude AI reads the story]
+    B --> C[🧠 AI reads the story]
     C --> D[📝 Describes the scariest scene]
     D --> E[🖼️ Pollinations paints the image]
     E --> F[🗄️ Cover saved to the database]
@@ -92,14 +92,11 @@ Want AI covers locally? Add `ANTHROPIC_API_KEY` to `.env`. Without it, covers ar
 | `npm run typecheck` | Checks types for the website and server |
 | `npm run build` | Production build of the website |
 
-## 📚 More details
-
-For the API reference, security work, test breakdown and deployment guide, see [`docs/TECHNICAL.md`](docs/TECHNICAL.md).
-
 ---
 
 <div align="center">
 
-Made with 🕯️ by **Ekansh Singh** · [GitHub](https://github.com/ekansh2010) · [LinkedIn](https://www.linkedin.com/in/ekansh-singh-005887289/)
+Made with 🕯️ by **Ekansh Singh** · 
+[GitHub](https://github.com/ekansh2010) · [LinkedIn](https://www.linkedin.com/in/ekansh-singh-005887289/)
 
 </div>
