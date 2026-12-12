@@ -9,6 +9,8 @@ export default defineConfig({
     setupFiles: ["tests/setup.ts"],
     // Each file boots its own in-memory MongoDB; run files sequentially to keep memory/CPU sane.
     fileParallelism: false,
+    // The default child-process pool sometimes loses its IPC channel on Windows ("Channel closed"); threads avoid that.
+    pool: "threads",
     testTimeout: 30_000,
     hookTimeout: 120_000,
     env: {
